@@ -1,4 +1,4 @@
-# SHA-256 Salt (Tuzlama) Simülatörü (250401021)
+# SHA-256 Salt (Tuzlama) Simülatörü
 
 Her çalıştırmada kriptografik olarak güvenli rastgele salt üreterek SHA-256 hash oluşturan, parola doğrulaması yapan ve bulguları yapılandırılmış JSON formatında raporlayan Python güvenlik aracı.
 
