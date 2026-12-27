@@ -1,0 +1,31 @@
+{
+    "proje": "Salt (Tuzlama) Simulatoru",
+    "zaman_damgasi": "2026-12-27 14:13:50",
+    "parametre_salt_byte": 21,
+    "islem_kayitlari": {
+        "calistirma_1": {
+            "uretilen_salt": "ac4a0f4eb4c7f035cb9c35e7218f9316232a0a4806",
+            "uretilen_sha256_hash": "97e5f316ea992cdb4c20a48ff54346f1982d1d201188cfa62d1446b9860de228"
+        },
+        "calistirma_2": {
+            "uretilen_salt": "b8340f041209a6699a2ba4364f7826c2c41726c472",
+            "uretilen_sha256_hash": "00a913d1c217d452d12023de0e8c0498f89006bb5b6f19eee8c2815a3fc719ec"
+        },
+        "dogrulama_dogru_parola_sonucu": true,
+        "dogrulama_yanlis_parola_sonucu": false
+    },
+    "bulgular": [
+        {
+            "bulgu_adi": "Zayif Parola Uzunlugu",
+            "detay": "Parola 8 karakterden kisa oldugu icin kaba kuvvet saldirilarina aciktir.",
+            "severity": "High",
+            "oneri": "Parola uzunlugunu en az 12 karakter yapin ve buyuk/kucuk harf ile rakam ekleyin."
+        },
+        {
+            "bulgu_adi": "Dinamik Tuzlama (Salting) Basarili",
+            "detay": "Ayni parola icin iki farkli calistirmada benzersiz salt ve SHA256 ozetleri uretildi.",
+            "severity": "Low",
+            "oneri": "Gokkusagi tablosu (Rainbow Table) saldirilarina karsi her kullanici icin benzersiz salt uretmeye devam edin."
+        }
+    ]
+}
